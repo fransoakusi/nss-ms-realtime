@@ -127,7 +127,7 @@ app.get('/api/online_users', (req, res) => {
   res.status(200).json({ online_users: Array.from(onlineUsers) });
 });
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 server.listen(PORT, () => {
   console.log(`WebSocket server running on port ${PORT}`);
 });
